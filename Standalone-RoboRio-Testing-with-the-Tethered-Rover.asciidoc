@@ -1,0 +1,11 @@
+# Introduction
+
+We have a lot of students who want to learn robot code development, and only a few FRC robots to work with. Mergius, our Stronghold robot, is frequently used for team outreach and STEM demos. That leaves Jules, our Steamworks robot, Mergio, our Power Up robot, and Plyboy, our controls trainer.
+
+Fortunately it is possible to do simple robot code and training work using only a bare RoboRio and a few other inexpensive parts! This page describes our "Tethered Rover" development and experimentation platform.
+
+# Parts List
+
+1. RoboRio 
+2. Stuff 
+3. Stuff
