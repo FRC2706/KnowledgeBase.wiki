@@ -4,7 +4,7 @@ We hope to use this section of our GitHub repo to store useful info.
 
 ## Software Stuff
 
-How to set up for 2018-2019 Java code development
+[[Setting Up For 2019 Java Software Development]]
 
 Standalone RoboRio testing with the Tethered Rover
 
