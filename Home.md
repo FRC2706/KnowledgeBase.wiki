@@ -1,6 +1,6 @@
 # Welcome to the FRC Team 2706 wiki!
 
-We hope to use this section of our GitHub repo to store useful info.
+This wiki tracks useful information that isn't related to a particular GitHub project (check each project's wiki, for example for Vision, for project specific knowledge bases).
 
 ## Software Stuff
 
@@ -11,3 +11,6 @@ We hope to use this section of our GitHub repo to store useful info.
 ## Controls Stuff
 
 Add fun controls stuff here
+
+## Raspberry Pi Stuff
+
