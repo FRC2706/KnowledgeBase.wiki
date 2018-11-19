@@ -2,7 +2,7 @@
 
 We have a lot of students who want to learn robot code development, and only a couple of existing FRC robots to work with. Some teams, especially rookies, don't even have that. We follow the good advice of building a robot control system laid out on a piece of plywood (we call ours Plyboy), but even this is expensive if you're setting up the entire FRC control system with a RoboRio, a PDP, VRM, access point, motor controllers, etc.
 
-Fortunately it is possible to do simple robot code and training work using only a bare RoboRio and a few other inexpensive parts! This page describes our "Tethered Rover" development and experimentation platform.
+Fortunately it is possible to do simple robot code and training work using only a bare RoboRio and a few other inexpensive parts. This page describes our "Tethered Rover" development and experimentation platform, which uses low-powered continuous-rotation micro servos to stand in for PWM-controlled motors, gearboxes, and motor controllers! We power it off a 12V wall supply which means no batteries or chargers to deal with.
 
 # Parts List
 
@@ -15,4 +15,12 @@ Fortunately it is possible to do simple robot code and training work using only 
 6. 18 gauge stranded wire
 7. Material for a rover chassis, such as Lexan, acrylic, plywood - ours is Lexan approx. 3"x5"
 8. Double sided foam tape or adhesive Velcro
+
+# Assembly
+
+1. We used a barrel connector with screw terminals that mates with the 12V power supply we acquired (from Princess Auto). We cut two short (about 3") lengths of red and black 18 gauge stranded wire, and attached them from the barrel connector to the plug-in power supply connector from the RoboRio. **Use a multimeter and verify the polarity before powering up the RoboRio!** 
+
+# References
+
+Other teams have done similar work with bare RoboRios. (insert CD reference)
 
