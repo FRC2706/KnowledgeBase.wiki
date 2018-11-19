@@ -1,4 +1,4 @@
-# Welcome to the FRC Team 2706 wiki!
+# Welcome to the FRC Team 2706 Knowledge Base!
 
 This wiki tracks useful information that isn't related to a particular GitHub project (check each project's wiki, for example, [Vision](https://github.com/FRC2706/TrackerboxReloaded/wiki), for project specific knowledge bases).
 
