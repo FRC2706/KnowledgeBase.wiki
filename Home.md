@@ -1,4 +1,6 @@
-Welcome to the FRC Team 2706 wiki!
+# Welcome to the FRC Team 2706 wiki!
+
+We hope to use this section of our GitHub repo to store useful info.
 
 ## Software Stuff
 
