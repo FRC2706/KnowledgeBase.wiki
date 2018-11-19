@@ -6,6 +6,6 @@ Fortunately it is possible to do simple robot code and training work using only 
 
 # Parts List
 
-1. RoboRio - https://www.andymark.com/products/ni-roborio
-2. Stuff 
+1. RoboRio - from [AndyMark](https://www.andymark.com/products/ni-roborio)
+2. 12V, 3A power supply - from [Amazon](https://www.amazon.ca/Topled-Light-Universal-100-240V-Lighting/dp/B01MCXGTH3/)
 3. Stuff
