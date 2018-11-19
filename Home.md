@@ -6,7 +6,7 @@ This wiki tracks useful information that isn't related to a particular GitHub pr
 
 [[Setting Up For 2019 Java Software Development]]
 
-[[RoboRio Testing with the Tethered Rover]]
+[[Standalone RoboRio Testing with the Tethered Rover]]
 
 ## Controls Stuff
 
