@@ -4,7 +4,7 @@ We hope to use this section of our GitHub repo to store useful info.
 
 ## Software Stuff
 
-[[Setting Up For 2019 Java Software Development]]
+[[Software/Setting Up For 2019 Java Software Development]]
 
 [[RoboRio Testing with the Tethered Rover]]
 
