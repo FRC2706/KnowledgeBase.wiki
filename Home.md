@@ -6,7 +6,7 @@ We hope to use this section of our GitHub repo to store useful info.
 
 [[Setting Up For 2019 Java Software Development]]
 
-Standalone RoboRio testing with the Tethered Rover
+[[RoboRio Testing with the Tethered Rover]]
 
 ## Controls Stuff
 
