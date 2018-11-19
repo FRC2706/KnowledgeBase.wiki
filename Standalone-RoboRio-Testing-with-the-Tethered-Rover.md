@@ -20,7 +20,7 @@ Fortunately it is possible to do simple robot code and training work using only 
 
 1. We used a barrel connector with screw terminals that mates with the 12V power supply we acquired (from Princess Auto). We cut two short (about 3") lengths of red and black 18 gauge stranded wire, and attached them from the barrel connector to the plug-in power supply connector from the RoboRio. **Use a multimeter and verify the polarity before powering up the RoboRio!** 
 
-2. Attach a wheel to the hub of each micro servo, and use a screw (included with the wheel) to secure it in place.
+2. Press-fit a wheel to the spline (the white output gear) of each micro servo, and use a screw (included with the wheel) to secure it in place. Alternately, attach a round horn (included with the servo) to the spline, screw it in place, and then attach a wheel to the horn.
 
 3. Using double-sided tape or Velcro, attach the servos to the chassis. We covered the sides of our chassis with Velcro strips so we can reposition the servos as needed, for example to make a 2WD versus 4WD drivetrain, to make room for a sensor, or to reconfigure the chassis entirely.
 
