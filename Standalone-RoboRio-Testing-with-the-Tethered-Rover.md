@@ -7,5 +7,5 @@ Fortunately it is possible to do simple robot code and training work using only 
 # Parts List
 
 1. RoboRio - from [AndyMark](https://www.andymark.com/products/ni-roborio)
-2. 12V, 3A power supply - from [Amazon](https://www.amazon.ca/Topled-Light-Universal-100-240V-Lighting/dp/B01MCXGTH3/), [Princess Auto](https://www.princessauto.com/en/detail/12v-dc-power-supply/A-p8732034e), etc.
-3. Stuff
+2. 12V, 2A or greater power supply - [This one from Amazon](https://www.amazon.ca/12V-LED-Strip-Power-Supply/dp/B07BJJJYS3/) includes a barrel connector with screw terminals which is convenient.
+3. 
