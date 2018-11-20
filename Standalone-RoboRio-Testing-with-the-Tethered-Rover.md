@@ -30,5 +30,6 @@ Fortunately it is possible to do simple robot code and training work using only 
 
 # References
 
-Other teams have done similar work with bare RoboRios. (insert CD reference)
+Other teams have done similar work with bare RoboRios. See: https://www.chiefdelphi.com/forums/showthread.php?threadid=163335
+
 
