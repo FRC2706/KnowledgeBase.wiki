@@ -41,16 +41,27 @@ Power up the RoboRio from the 12 volt wall power supply. Connect it to your PC v
 As long as you keep the current draw down, you can do a lot of testing and prototyping work on a bare RoboRio:
 
 * connect servos (either continuous rotation or traditional) to stand in for PWM-connected motor controllers, to the PWM ports
-* set up a 2WD or 4WD drivetrain using the Tethered Rover platform
+* run basic 2WD or 4WD drivetrain code using the Tethered Rover platform
+* test simple timed autonomous drive modes
 * connect sensors, such as ultrasonic or infrared distance sensors, potentiometers, or contact switches, to the DIO or Analog Input ports
 * connect a webcam to the RoboRio's USB port
 * connect an MXP expansion board such as a RioDuino or NavX (you would need to move the RoboRio around to simulate robot movement)
+* connect to external devices like Raspberry Pi to test a vision pipeline via networktables
+* test logging to your driver station PC
+* test Dashboards on your driver station PC
+
+**DO NOT** attempt to run "full size" motors (like CIMs). If you want to do this, install a bigger power supply (12 volts at 20-50 amps or even higher), or use a battery, and use a PDP with circuit breakers to prevent overloading.
+
+# Expansion
+
+The idea behind this tiny Tethered Rover platform was to provide the lowest-cost and most minimal way to test and deploy robot code. We can transport the entire kit inside a small briefcase:
+
+If you want to do more, you could turn this into a full FRC control systems trainer. See what we've done with Plyboy for ideas.
 
 # References
 
 Other teams have done similar work with bare RoboRios. See: 
 https://www.chiefdelphi.com/forums/showthread.php?threadid=163335
 https://www.chiefdelphi.com/forums/showthread.php?t=140308
-
 
 
