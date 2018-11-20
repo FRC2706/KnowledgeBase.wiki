@@ -28,6 +28,24 @@ Fortunately it is possible to do simple robot code and training work using only 
 
 5. Label each servo (e.g. "A", "B", "C", "D") and the cables so they're easy to keep track of.
 
+# Software Pre-Requisites
+
+To develop robot code (for the 2018-2019 season) and talk to the RoboRio you'll need to install the development tools. Follow the guidelines on this page.
+
+Ensure the RoboRio has been imaged with the 2018 image.
+
+# Usage
+
+Power up the RoboRio from the 12 volt wall power supply. Connect it to your PC via the USB A-B cable. This sidesteps the WiFi connection normally used to communicate with the RoboRio (hey, it's tethered anyway). If desired, you could set up a wireless AP and connect the RoboRio Ethernet port. You can then connect to the RoboRio via WiFi.
+
+As long as you keep the current draw down, you can do a lot of testing and prototyping work on a bare RoboRio:
+
+* connect servos (either continuous rotation or traditional) to stand in for PWM-connected motor controllers, to the PWM ports
+* set up a 2WD or 4WD drivetrain using the Tethered Rover platform
+* connect sensors, such as ultrasonic or infrared distance sensors, potentiometers, or contact switches, to the DIO or Analog Input ports
+* connect a webcam to the RoboRio's USB port
+* connect an MXP expansion board such as a RioDuino or NavX (you would need to move the RoboRio around to simulate robot movement)
+
 # References
 
 Other teams have done similar work with bare RoboRios. See: 
