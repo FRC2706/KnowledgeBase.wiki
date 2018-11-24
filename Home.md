@@ -12,5 +12,7 @@ This wiki tracks useful information that isn't related to a particular GitHub pr
 
 ScreenSteps Live [Control System Hardware Overview](https://wpilib.screenstepslive.com/s/4485/m/13503/l/599672-2017-frc-control-system-hardware-overview)
 
+Team 358 [Control System Technical Resources](http://www.team358.org/files/programming/ControlSystem2015-2019/)
+
 ## Raspberry Pi Stuff
 
