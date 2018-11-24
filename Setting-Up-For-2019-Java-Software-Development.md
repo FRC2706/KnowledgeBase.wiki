@@ -6,9 +6,11 @@ In the 2018-2019 season, we are switching to a new development environment based
 
 3. Download and install Visual Studio Code following the instructions from Screen Steps Live: https://wpilib.screenstepslive.com/s/currentCS/m/79833/l/932382-installing-vs-code
 
-4. Install the plugins according to the Screen Steps website: C/C++ plugin, Java Extension Pack
+4. Search for and install the VS Code plugins according to the Screen Steps website: C/C++ plugin, Java Extension Pack
 
 5. Download the latest **alpha** version of the wpilib .vsix archive from GitHub: https://github.com/wpilibsuite/vscode-wpilib/releases/tag/v2019.0.0-alpha-4
+
+ Manually install this plugin.
 
 6. Download the FRC 2018 Update Suite (version 2018.1.0) from National Instruments: http://www.ni.com/download/first-robotics-software-2017/7183/en/
 
