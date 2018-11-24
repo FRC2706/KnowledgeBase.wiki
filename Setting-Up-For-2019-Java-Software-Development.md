@@ -39,3 +39,9 @@ We find the following tools to be helpful for software development:
 - Git (command line) - https://gitforwindows.org/
 - GitHub Desktop client - https://desktop.github.com/
 - Notepad++ - https://notepad-plus-plus.org/
+
+# Working through alpha issues
+
+This ChiefDelphi thread answers a lot of questions about how to do stuff using the 2019 alpha release.
+
+- https://www.chiefdelphi.com/forums/showthread.php?t=166071
