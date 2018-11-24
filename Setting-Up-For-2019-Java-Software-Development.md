@@ -14,7 +14,7 @@ In the 2018-2019 season, we are switching to a new development environment based
 
 6. Download the FRC 2018 Update Suite (version 2018.1.0) from National Instruments: http://www.ni.com/download/first-robotics-software-2017/7183/en/
 
-Note: this is a large download, and you will need to create a free NI login account. Expect to do this again after kickoff when they release an FRC 2019 Update Suite.
+  Note: this is a large download, and you will need to create a free NI login account. Expect to do this again after kickoff when they release an FRC 2019 Update Suite.
 
 7. Install the FRC 2018 Update Suite. Ignore any requests for serial numbers, these apply to specific National Instruments software that we won't be using.
 
