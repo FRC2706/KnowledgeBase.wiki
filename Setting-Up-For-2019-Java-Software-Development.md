@@ -2,7 +2,7 @@ In the 2018-2019 season, we are switching to a new development environment based
 
 1. Get a Java 8 JDK installed on your computer. Download one from here: https://www.oracle.com/technetwork/java/javase/downloads/jdk8-downloads-2133151.html
 
-2. Install the JDK. [https://docs.oracle.com/cd/E19182-01/820-7851/inst_cli_jdk_javahome_t/](Set a Windows System Environment variable called JAVA_HOME) and point it to your JDK install location, e.g. JAVA_HOME=C:\Program Files\Java\jdk1.8.0_191
+2. Install the JDK. [Set a Windows System Environment variable called JAVA_HOME](https://docs.oracle.com/cd/E19182-01/820-7851/inst_cli_jdk_javahome_t/) and point it to your JDK install location, e.g. JAVA_HOME=C:\Program Files\Java\jdk1.8.0_191
 
 3. Download and install Visual Studio Code following the instructions from Screen Steps Live: https://wpilib.screenstepslive.com/s/currentCS/m/79833/l/932382-installing-vs-code
 
