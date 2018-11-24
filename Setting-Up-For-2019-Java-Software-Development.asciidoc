@@ -8,4 +8,24 @@ In the 2018-2019 season, we are switching to a new development environment based
 
 3. Download and install Visual Studio Code following the instructions from Screen Steps Live: https://wpilib.screenstepslive.com/s/currentCS/m/79833/l/932382-installing-vs-code
 
+4. Install the plugins according to the Screen Steps website: C/C++ plugin, Java Extension Pack
 
+5. Download the latest **alpha** version of the wpilib .vsix archive from GitHub: https://github.com/wpilibsuite/vscode-wpilib/releases/tag/v2019.0.0-alpha-4
+
+6. Download the FRC 2018 Update Suite (version 2018.1.0) from National Instruments: http://www.ni.com/download/first-robotics-software-2017/7183/en/
+
+Note: this is a large download, and you will need to create a free NI login account. Expect to do this again after kickoff when they release an FRC 2019 Update Suite.
+
+7. Install the FRC 2018 Update Suite. Ignore any requests for serial numbers, these apply to specific National Instruments software that we won't be using.
+
+# Setting Up a Brand New RoboRio
+
+If you're powering up a fresh RoboRio, run the RoboRio imaging tool, connect to it via USB, and flash it with the latest 2018 image (included with the imaging tool). You'll need to do this first before you can deploy code!
+
+# Other useful tools
+
+We find the following tools to be helpful for software development:
+
+- Git (command line) - https://gitforwindows.org/
+- GitHub Desktop client - https://desktop.github.com/
+- Notepad++ - https://notepad-plus-plus.org/
