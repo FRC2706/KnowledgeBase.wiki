@@ -18,6 +18,14 @@ In the 2018-2019 season, we are switching to a new development environment based
 
 7. Install the FRC 2018 Update Suite. Ignore any requests for serial numbers, these apply to specific National Instruments software that we won't be using.
 
+# Additional libraries
+
+Team 2706 uses Talon SRX motor controllers and Nav-X gyros. These have additional libraries that must be installed.
+
+- CTRE Phoenix Framework Installer for Talon SRX: http://www.ctr-electronics.com/downloads/installers/CTRE%20Phoenix%20Framework%20v5.8.1.0.zip
+
+- NavX libraries:
+
 # Setting Up a Brand New RoboRio
 
 If you're powering up a fresh RoboRio, run the RoboRio imaging tool, connect to it via USB, and flash it with the latest 2018 image (included with the imaging tool). You'll need to do this first before you can deploy code!
