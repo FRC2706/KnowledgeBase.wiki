@@ -24,7 +24,9 @@ Team 2706 uses Talon SRX motor controllers and Nav-X gyros. These have additiona
 
 - CTRE Phoenix Framework Installer for Talon SRX: http://www.ctr-electronics.com/downloads/installers/CTRE%20Phoenix%20Framework%20v5.8.1.0.zip
 
-- NavX libraries:
+- NavX libraries: https://pdocs.kauailabs.com/navx-mxp/software/roborio-libraries/java/
+
+Download and unzip these installers and run them.
 
 # Setting Up a Brand New RoboRio
 
