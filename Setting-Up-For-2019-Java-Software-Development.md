@@ -26,7 +26,7 @@ Team 2706 uses Talon SRX motor controllers and Nav-X gyros. These have additiona
 
 - NavX libraries: https://pdocs.kauailabs.com/navx-mxp/software/roborio-libraries/java/
 
-Download and unzip these installers and run them.
+Download and unzip these installers and run them. Both installers put their code into a local maven repo (unfortunately both of these place them in *different* local maven repos... sigh) and for the alpha version you are expected to edit your gradle configuration to point to them. The final release will automate this process.
 
 # Setting Up a Brand New RoboRio
 
