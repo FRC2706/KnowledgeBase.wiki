@@ -1,5 +1,3 @@
-# Setting up for 2019 Java Software Development
-
 In the 2018-2019 season, we are switching to a new development environment based on Visual Studio Code. For fall 2018, we follow the instructions from the wpilib alpha test to get this going:
 
 1. Get a Java 8 JDK installed on your computer. Download one from here: https://www.oracle.com/technetwork/java/javase/downloads/jdk8-downloads-2133151.html
