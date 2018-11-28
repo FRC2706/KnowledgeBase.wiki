@@ -16,11 +16,11 @@ In the 2018-2019 season, we are switching to a new development environment based
 
   Note: this is a large download, and you will need to create a free NI login account. Expect to do this again after kickoff when they release an FRC 2019 Update Suite.
 
-7. Install the FRC 2018 Update Suite. Ignore any requests for serial numbers, these apply to specific National Instruments software that we won't be using.
+7. Install the FRC 2018 Update Suite. Ignore any requests for serial numbers, these apply to specific National Instruments software that our team doesn't use. (If your team does need it, refer to the serial numbers provided in your kit of parts.)
 
 # Additional libraries
 
-Team 2706 uses Talon SRX motor controllers and Nav-X gyros. These have additional libraries that must be installed.
+Team 2706 uses Talon SRX motor controllers and the Kauai Labs NavX-MXP gyro/IMU. These have additional libraries that must be installed.
 
 - CTRE Phoenix Framework Installer for Talon SRX: http://www.ctr-electronics.com/downloads/installers/CTRE%20Phoenix%20Framework%20v5.8.1.0.zip
 
