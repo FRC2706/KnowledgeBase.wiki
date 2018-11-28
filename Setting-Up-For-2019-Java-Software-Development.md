@@ -30,7 +30,7 @@ Download and unzip these installers and run them. Both installers put their code
 
 ## Editing your gradle configuration for CTRE stuff
 
-Example:
+See Example: https://github.com/JCaporuscio/phoenix-gradlerio-examples/blob/master/FirstJava/build.gradle
 
     repositories{
          maven {url "${System.getProperty('user.home')}/releases/maven/release/"}
