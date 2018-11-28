@@ -52,6 +52,20 @@ As long as you keep the current draw down, you can do a lot of testing and proto
 
 **DO NOT** attempt to run "full size" motors (like CIMs). If you want to do this, install a bigger power supply (12 volts at 20-50 amps or even higher), or use a battery, and use a PDP with circuit breakers to prevent overloading.
 
+# Exercises
+
+1. Create a sample TankDrive project. By default this assumes two motors, a left motor on PWM output 0 and a right motor on PWM output 1. Set up the Tethered Rover accordingly. Deploy the code, and drive it with two joysticks.
+
+2. Now add two more servos and modify the code to use speed controller groups. Both left-side servos should rotate in unison, as should both right-side servos.
+
+3. Modify the code to use arcade drive instead of tank drive.
+
+4. Add support for joystick buttons. For example, set up an LED on one of the RoboRio DIO's and set up the code so that it lights up when you press a joystick button, and turns off when you release it.
+
+5. Tie in the joystick button behavior to the drivetrain. For example, only allow the robot to be driven while a button is held down. Or, set up a button as a brake, and command the robot to stop (and disallow driving) as long as the button is held.
+
+6. Plug a webcam (such as the Microsoft LifeCam HD 3000) into one of the RoboRio's USB ports. Get the video image to stream to the driver station dashboard.
+
 # Expansion
 
 The idea behind this tiny Tethered Rover platform was to provide the lowest-cost and most minimal way to test and deploy robot code. We can transport the entire kit inside a small briefcase:
