@@ -1,12 +1,12 @@
 In the 2018-2019 season, we are switching to a new development environment based on Visual Studio Code. For fall 2018, we follow the instructions from the wpilib alpha test to get this going:
 
-1. Get a Java 8 JDK installed on your computer. Download one from here: https://www.oracle.com/technetwork/java/javase/downloads/jdk8-downloads-2133151.html
+1. Install a Java 8 JDK (**not JRE**). Download one from here: https://www.oracle.com/technetwork/java/javase/downloads/jdk8-downloads-2133151.html
 
 2. Install the JDK. [Set a Windows System Environment variable called JAVA_HOME](https://docs.oracle.com/cd/E19182-01/820-7851/inst_cli_jdk_javahome_t/) and point it to your JDK install location, e.g. JAVA_HOME=C:\Program Files\Java\jdk1.8.0_191
 
 3. Download and install Visual Studio Code following the instructions from Screen Steps Live: https://wpilib.screenstepslive.com/s/currentCS/m/79833/l/932382-installing-vs-code
 
-4. Search for and install the VS Code plugins according to the Screen Steps website: C/C++ plugin, Java Extension Pack
+4. Search for and install the VS Code plugins according to the Screen Steps website: C/C++ plugin, Java Extension Pack. Reload VS Code after installing each plugin.
 
 5. Download the latest **alpha** version of the wpilib .vsix archive from GitHub: https://github.com/wpilibsuite/vscode-wpilib/releases/tag/v2019.0.0-alpha-4
 
