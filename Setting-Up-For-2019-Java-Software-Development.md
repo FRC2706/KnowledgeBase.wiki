@@ -39,7 +39,6 @@ See Example: https://github.com/JCaporuscio/phoenix-gradlerio-examples/blob/mast
     
     ext.PhoenixVersion = "5.8.1"
 
-    (…)
     dependencies {
         compile wpilib()
         compile "com.ctre.phoenix:api-java:${PhoenixVersion}"
