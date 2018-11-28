@@ -28,6 +28,18 @@ Team 2706 uses Talon SRX motor controllers and Nav-X gyros. These have additiona
 
 Download and unzip these installers and run them. Both installers put their code into a local maven repo (unfortunately both of these place them in *different* local maven repos... sigh) and for the alpha version you are expected to edit your gradle configuration to point to them. The final release will automate this process.
 
+## Editing your gradle configuration for CTRE stuff
+
+Example:
+
+`repositories{
+    maven {url "${System.getProperty('user.home')}/releases/maven/release/"}
+    maven {url "http://devsite.ctr-electronics.com/maven/release/"}
+}
+
+ext.PhoenixVersion = "5.8.1"
+`
+
 # Setting Up a Brand New RoboRio
 
 If you're powering up a fresh RoboRio, run the RoboRio imaging tool, connect to it via USB, and flash it with the latest 2018 image (included with the imaging tool). You'll need to do this first before you can deploy code!
