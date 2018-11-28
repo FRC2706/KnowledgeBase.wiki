@@ -32,12 +32,12 @@ Download and unzip these installers and run them. Both installers put their code
 
 Example:
 
-> repositories{
->     maven {url "${System.getProperty('user.home')}/releases/maven/release/"}
->     maven {url "http://devsite.ctr-electronics.com/maven/release/"}
-> }
-
-> ext.PhoenixVersion = "5.8.1"
+    repositories{
+         maven {url "${System.getProperty('user.home')}/releases/maven/release/"}
+         maven {url "http://devsite.ctr-electronics.com/maven/release/"}
+    }
+    
+    ext.PhoenixVersion = "5.8.1"
 
 
 # Setting Up a Brand New RoboRio
