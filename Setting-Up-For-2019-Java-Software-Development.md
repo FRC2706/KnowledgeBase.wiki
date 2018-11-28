@@ -39,6 +39,15 @@ See Example: https://github.com/JCaporuscio/phoenix-gradlerio-examples/blob/mast
     
     ext.PhoenixVersion = "5.8.1"
 
+    (…)
+    dependencies {
+        compile wpilib()
+        compile "com.ctre.phoenix:api-java:${PhoenixVersion}"
+        compile "com.ctre.phoenix:wpiapi-java:${PhoenixVersion}"
+        nativeZip "com.ctre.phoenix:cci:${PhoenixVersion}:linuxathena@zip"
+        compile ctre()
+        compile navx()
+    }
 
 # Setting Up a Brand New RoboRio
 
