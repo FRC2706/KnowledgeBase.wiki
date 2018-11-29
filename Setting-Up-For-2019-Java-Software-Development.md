@@ -4,15 +4,17 @@ In the 2018-2019 season, we are switching to a new development environment based
 
 2. Install the JDK. [Set a Windows System Environment variable called JAVA_HOME](https://docs.oracle.com/cd/E19182-01/820-7851/inst_cli_jdk_javahome_t/) and point it to your JDK install location, e.g. JAVA_HOME=C:\Program Files\Java\jdk1.8.0_191
 
-3. Download and install Visual Studio Code following the instructions from Screen Steps Live: https://wpilib.screenstepslive.com/s/currentCS/m/79833/l/932382-installing-vs-code
+3. (Optional) Add the Java directory, e.g. C:\Program Files\Java\jdk1.8.0_191\bin, to your system path environment variable. [Here's how.](https://www.java.com/en/download/help/path.xml)
 
-4. Search for and install the VS Code plugins according to the Screen Steps website: C/C++ plugin, Java Extension Pack. Reload VS Code after installing each plugin.
+4. Download and install Visual Studio Code following the instructions from Screen Steps Live: https://wpilib.screenstepslive.com/s/currentCS/m/79833/l/932382-installing-vs-code
 
-5. Download the latest **alpha** version of the *vscode-wpilib-2019.0.0-alpha-4.vsix* file from GitHub: https://github.com/wpilibsuite/vscode-wpilib/releases/tag/v2019.0.0-alpha-4
+5. Search for and install the VS Code plugins according to the Screen Steps website: C/C++ plugin, Java Extension Pack. Reload VS Code after installing each plugin.
 
- Manually install this plugin according to the instructions from Screen Steps Live.
+6. Download the latest **alpha** version of the *vscode-wpilib-2019.0.0-alpha-4.vsix* file from GitHub: https://github.com/wpilibsuite/vscode-wpilib/releases/tag/v2019.0.0-alpha-4
 
-6. Download the FRC 2018 Update Suite (version 2018.1.0) from National Instruments: http://www.ni.com/download/first-robotics-software-2017/7183/en/
+  Manually install this plugin according to the instructions from Screen Steps Live.
+
+7. Download the FRC 2018 Update Suite (version 2018.1.0) from National Instruments: http://www.ni.com/download/first-robotics-software-2017/7183/en/
 
   Note: this is a large download, and you will need to create a free NI login account. Expect to do this again after kickoff when they release an FRC 2019 Update Suite.
 
