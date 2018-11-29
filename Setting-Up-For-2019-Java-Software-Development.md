@@ -48,9 +48,9 @@ See Example: https://github.com/JCaporuscio/phoenix-gradlerio-examples/blob/mast
         compile navx()
     }
 
-# Setting Up a Brand New RoboRio
+# Setting Up The RoboRio
 
-If you're powering up a fresh RoboRio, run the RoboRio imaging tool, connect to it via USB, and flash it with the latest 2018 image (included with the imaging tool). You'll need to do this first before you can deploy code!
+The RoboRio **must** be running the latest 2018 image (v17). If you're using an older RoboRio, or a brand new one, connect it to your PC via USB, run the RoboRio imaging tool, and flash it with the image. You'll need to do this first before you can deploy code!
 
 # Other useful tools
 
