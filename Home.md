@@ -20,6 +20,8 @@ TBD
 
 ## General FIRST/FRC Resources
 
+FRC Game & Season Materials: Straight from the source, always start here for your game manuals, field drawings, Q&A, and other stuff related to the current year's game: https://www.firstinspires.org/robotics/frc/game-and-season
+
 Chief Delphi is a huge online forum community of mentors and students: http://www.chiefdelphi.com
 
 FRC Discord: http://discord.gg/frc
