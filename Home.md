@@ -18,7 +18,7 @@ Team 358 [Control System Technical Resources](http://www.team358.org/files/progr
 
 TBD
 
-## General FIRST/FRC Resources
+## General FRC Resources
 
 FRC Game & Season Materials: Straight from the source, always start here for your game manuals, field drawings, Q&A, and other stuff related to the current year's game: https://www.firstinspires.org/robotics/frc/game-and-season
 
