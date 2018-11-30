@@ -21,3 +21,6 @@ TBD
 ## General FIRST/FRC Resources
 
 Chief Delphi is a huge online forum community of mentors and students: http://www.chiefdelphi.com
+
+FRC Discord: http://discord.gg/frc
+
