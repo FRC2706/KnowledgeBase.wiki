@@ -16,7 +16,7 @@ Team 358 [Control System Technical Resources](http://www.team358.org/files/progr
 
 ## Raspberry Pi Resources
 
-TBD
+COMING SOON
 
 ## General FRC Resources
 
