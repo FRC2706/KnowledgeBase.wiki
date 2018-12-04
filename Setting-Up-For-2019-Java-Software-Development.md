@@ -18,7 +18,7 @@ In the 2018-2019 season, we are switching to a new development environment based
 
   Note: this is a large download, and you will need to create a free NI login account. Expect to do this again after kickoff when they release an FRC 2019 Update Suite.
 
-7. Install the FRC 2018 Update Suite. Ignore any requests for serial numbers, these apply to specific National Instruments software that our team doesn't use. (If your team does need it, refer to the serial numbers provided in your kit of parts.)
+8. Install the FRC 2018 Update Suite. Ignore any requests for serial numbers, these apply to specific National Instruments software that our team doesn't use. (If your team does need it, refer to the serial numbers provided in your kit of parts.)
 
 # Additional libraries
 
