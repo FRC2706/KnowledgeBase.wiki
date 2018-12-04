@@ -24,5 +24,5 @@ Team 358 [Control System Technical Resources](http://www.team358.org/files/progr
 
 ## Raspberry Pi Resources
 
-COMING SOON
+COMING SOON - but there's some good stuff in [Vision](https://github.com/FRC2706/TrackerboxReloaded/wiki)
 
