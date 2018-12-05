@@ -26,7 +26,7 @@ In the 2018-2019 season, we are switching to a new development environment based
 
 # Additional libraries
 
-Team 2706 uses Talon SRX motor controllers and the Kauai Labs NavX-MXP gyro/IMU. These have additional libraries that must be installed.
+Team 2706 uses Talon SRX motor controllers and the Kauai Labs NavX-MXP gyro/IMU. These have additional libraries that must be installed. (*I think?*)
 
 - CTRE Phoenix Framework Installer for Talon SRX: http://www.ctr-electronics.com/downloads/installers/CTRE%20Phoenix%20Framework%20v5.8.1.0.zip
 
