@@ -12,7 +12,7 @@ FRC Discord: http://discord.gg/frc
 
 ## Software Resources
 
-[[Setting Up For 2019 Java Software Development]]
+[[Setting Up For 2019 Java Software Development in Windows]]
 
 [[Standalone RoboRio Testing with the Tethered Rover]]
 
